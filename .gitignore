@@ -1,1 +1,8 @@
 apps.zip
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+node_modules/
