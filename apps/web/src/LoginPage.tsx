@@ -9,8 +9,8 @@ type LoginPageProps = {
 };
 
 function LoginPage({ onLoginSuccess, onGoToRegister }: LoginPageProps) {
-  const [email, setEmail] = useState("achint@example.com");
-  const [password, setPassword] = useState("password123");
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
   const [isLoading, setIsLoading] = useState(false);
   const [errorMessage, setErrorMessage] = useState("");
 
