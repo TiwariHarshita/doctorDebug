@@ -9,10 +9,10 @@ type RegisterPageProps = {
 };
 
 function RegisterPage({ onRegisterSuccess, onGoToLogin }: RegisterPageProps) {
- const [name, setName] = useState("Demo User");
-const [email, setEmail] = useState("demo@example.com");
-const [password, setPassword] = useState("password123");
-const [organizationName, setOrganizationName] = useState("Demo Workspace");
+ const [name, setName] = useState("");
+const [email, setEmail] = useState("");
+const [password, setPassword] = useState("");
+const [organizationName, setOrganizationName] = useState("");
   const [isLoading, setIsLoading] = useState(false);
   const [errorMessage, setErrorMessage] = useState("");
 
