@@ -6,6 +6,8 @@ DoctorDebug helps developers track backend errors, monitor incidents, and analyz
 
 **[Live Application](https://doctordebug-rho.vercel.app)** | **[npm Package](https://www.npmjs.com/package/@nofacecodexd/crackdock)**
 
+![DoctorDebug dashboard showing 24 captured errors grouped into 5 open incidents](doctordebug-dashboard.png)
+
 ## Features
 
 - **Error Monitoring:** Capture and track backend errors.
@@ -13,6 +15,18 @@ DoctorDebug helps developers track backend errors, monitor incidents, and analyz
 - **AI-Powered Debugging:** Analyze errors using OpenAI, Gemini, Anthropic, OpenRouter, or compatible AI providers.
 - **Project Management:** Monitor multiple applications from one dashboard.
 - **SDK Integration:** Connect Node.js and Express applications using the npm package.
+
+## Screenshots
+
+**Events:** see each error with its service, route, linked incident and stack trace.
+
+![Events page with a selected error and its details](doctordebug-events.png)
+
+**Analytics:** find the services and routes that fail most.
+
+![Analytics page listing top services and routes by error count](doctordebug-analytics.png)
+
+*Screenshots use demo data.*
 
 ## Tech Stack
 
