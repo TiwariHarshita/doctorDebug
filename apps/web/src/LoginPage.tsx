@@ -61,7 +61,7 @@ function LoginPage({ onLoginSuccess, onGoToRegister }: LoginPageProps) {
               </div>
 
               <div>
-                <p className="text-lg font-extrabold">DebugPilot</p>
+                <p className="text-lg font-extrabold">DoctorDebug</p>
                 <p className="text-sm font-medium text-white/45">
                   AI debugging SaaS
                 </p>
@@ -115,7 +115,7 @@ function LoginPage({ onLoginSuccess, onGoToRegister }: LoginPageProps) {
                 Welcome back
               </h2>
               <p className="mt-2 text-sm font-medium leading-6 text-[#6B7280]">
-                Login to your DebugPilot workspace.
+                Login to your DoctorDebug workspace.
               </p>
             </div>
 
@@ -164,7 +164,7 @@ function LoginPage({ onLoginSuccess, onGoToRegister }: LoginPageProps) {
             </form>
 
             <p className="mt-6 text-center text-sm font-semibold text-[#6B7280]">
-              New to DebugPilot?{" "}
+              New to DoctorDebug?{" "}
               <button
                 onClick={onGoToRegister}
                 className="font-extrabold text-[#111111]"

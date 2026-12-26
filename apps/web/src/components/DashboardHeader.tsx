@@ -14,7 +14,7 @@ function DashboardHeader({ currentUser }: DashboardHeaderProps) {
         </h1>
 
         <p className="mt-1 text-[15px] font-medium text-[#6B7280]">
-          DebugPilot monitoring dashboard
+          DoctorDebug monitoring dashboard
         </p>
       </div>
 

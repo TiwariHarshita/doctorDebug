@@ -24,7 +24,7 @@ function Sidebar({ currentPath, onNavigate, onLogout }: SidebarProps) {
         </div>
 
         <div className="hidden group-hover:block">
-          <p className="text-sm font-extrabold">DebugPilot</p>
+          <p className="text-sm font-extrabold">DoctorDebug</p>
           <p className="text-xs font-medium text-white/45">Monitor API</p>
         </div>
       </div>

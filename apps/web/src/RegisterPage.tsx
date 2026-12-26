@@ -79,7 +79,7 @@ onRegisterSuccess();
               </div>
 
               <div>
-                <p className="text-lg font-extrabold">DebugPilot</p>
+                <p className="text-lg font-extrabold">DoctorDebug</p>
                 <p className="text-sm font-medium text-white/45">
                   AI debugging SaaS
                 </p>
@@ -141,7 +141,7 @@ onRegisterSuccess();
                 Create account
               </h2>
               <p className="mt-2 text-sm font-medium leading-6 text-[#6B7280]">
-                Start your DebugPilot workspace and connect your first backend
+                Start your DoctorDebug workspace and connect your first backend
                 project.
               </p>
             </div>

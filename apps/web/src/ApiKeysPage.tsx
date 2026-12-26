@@ -132,7 +132,7 @@ function ApiKeysPage({ projectId, onBack }: ApiKeysPageProps) {
           </h1>
 
           <p className="mt-1 text-[15px] font-medium text-[#6B7280]">
-            Manage keys used by SDKs to send events into DebugPilot.
+            Manage keys used by SDKs to send events into DoctorDebug.
           </p>
         </div>
 
