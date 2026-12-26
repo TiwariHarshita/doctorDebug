@@ -158,7 +158,7 @@ function DashboardPage({
             </h3>
 
             <p className="mx-auto mt-4 max-w-sm text-center text-sm font-medium leading-6 text-white/55">
-              Add DebugPilot middleware once and monitor your backend in real
+              Add DoctorDebug middleware once and monitor your backend in real
               time.
             </p>
 

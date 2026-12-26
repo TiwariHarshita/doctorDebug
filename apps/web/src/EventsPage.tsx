@@ -117,7 +117,7 @@ function EventsPage({ projectId, onBack }: EventsPageProps) {
           </h1>
 
           <p className="mt-1 text-[15px] font-medium text-[#6B7280]">
-            Raw errors and logs captured by the DebugPilot SDK.
+            Raw errors and logs captured by the DoctorDebug SDK.
           </p>
         </div>
 

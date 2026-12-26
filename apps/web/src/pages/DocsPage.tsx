@@ -3,12 +3,12 @@
 export default function DocsPage() {
   return (
     <div>
-      <h1>DebugPilot Docs</h1>
+      <h1>DoctorDebug Docs</h1>
 
       <h2>1. Install SDK</h2>
       <pre>npm install debugpilot-sdk</pre>
 
-      <h2>2. Initialize DebugPilot</h2>
+      <h2>2. Initialize DoctorDebug</h2>
       <pre>{`import { DebugPilot } from "debugpilot-sdk";
 
 const debugPilot = new DebugPilot({

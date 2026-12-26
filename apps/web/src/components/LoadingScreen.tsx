@@ -3,7 +3,7 @@ type LoadingScreenProps = {
 };
 
 function LoadingScreen({
-  message = "Loading DebugPilot dashboard..."
+  message = "Loading DoctorDebug dashboard..."
 }: LoadingScreenProps) {
   return (
     <div className="flex min-h-screen items-center justify-center bg-[#F7F8FB]">
